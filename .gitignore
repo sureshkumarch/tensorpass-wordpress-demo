@@ -1,0 +1,24 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+wp-config.php
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.sql
+*.sql.gz
+*.log
+# Local dependencies and build products
+node_modules/
+vendor/
+dist/
+wp-content/uploads/
+# Test output and editor files
+test-results/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
